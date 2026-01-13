@@ -1,10 +1,10 @@
 {
-  "name": "ira-ai-clone-free",
+  "name": "shreya-ai",
   "version": "1.0.0",
-  "description": "Free AI companion app using Gemini API and SQLite - Clone of Rumik AI's Ira",
+  "description": "Free AI companion app using Gemini API and SQLite",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "node server_simple.mjs",
     "dev": "nodemon server.js",
     "install-all": "npm install && cd client && npm install",
     "build": "cd client && npm run build",
